@@ -3,8 +3,12 @@
 A terminal UI for managing Arch Linux packages — see **pacman** and **AUR** packages in one place, check for updates, and upgrade interactively.
 
 <!--
-![screenshot](https://github.com/dom/cherry-cli/assets/screenshot.png)
+![screenshot](https://github.com/dominic-codespoti/cherry-cli/assets/screenshot.png)
 -->
+
+[![Crates.io](https://img.shields.io/crates/v/cherry-tui)](https://crates.io/crates/cherry-tui)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![CI](https://github.com/dominic-codespoti/cherry-cli/actions/workflows/ci.yml/badge.svg)](https://github.com/dominic-codespoti/cherry-cli/actions)
 
 ## Features
 
@@ -26,22 +30,28 @@ A terminal UI for managing Arch Linux packages — see **pacman** and **AUR** pa
 
 ## Installation
 
-### From crates.io
+### From crates.io (recommended)
 
 ```sh
 cargo install cherry-tui
 ```
 
+> You'll need [Rust](https://rustup.rs/) installed. If you don't have it: `curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh`
+
 ### From source
 
 ```sh
-git clone https://github.com/dom/cherry-cli.git
+git clone https://github.com/dominic-codespoti/cherry-cli.git
 cd cherry-cli
 cargo build --release
 # binary is at target/release/cherry-tui
+# optionally copy it to your PATH:
+sudo cp target/release/cherry-tui /usr/local/bin/
 ```
 
 ## Usage
+
+Run it from any terminal:
 
 ```sh
 cherry-tui
